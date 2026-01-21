@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Wine Cultivar Prediction</title>
+</head>
+<body>
+    <h1>Wine Cultivar Origin Prediction</h1>
+    <form method="POST">
+        <label>Alcohol:</label><input type="text" name="alcohol" required><br>
+        <label>Malic Acid:</label><input type="text" name="malic_acid" required><br>
+        <label>Ash:</label><input type="text" name="ash" required><br>
+        <label>Alcalinity of Ash:</label><input type="text" name="alcalinity_of_ash" required><br>
+        <label>Magnesium:</label><input type="text" name="magnesium" required><br>
+        <label>Flavanoids:</label><input type="text" name="flavanoids" required><br>
+        <button type="submit">Predict</button>
+    </form>
+
+    {% if prediction %}
+        <h2>Prediction: {{ prediction }}</h2>
+    {% endif %}
+</body>
+</html>

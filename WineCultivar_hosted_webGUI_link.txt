@@ -1,0 +1,6 @@
+Name: Apara Opeyemi
+Matric Number: 22cd032114
+Machine Learning Algorithm Used: Logistic Regression
+Model Persistence Method: Pickle
+Live URL: https://your-deployed-link
+GitHub Repository: https://github.com/yourusername/WineCultivar_Project_AparaOpeyemi_22cd032114
